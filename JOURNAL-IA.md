@@ -54,6 +54,15 @@
 - Proposition de l’IA : Le contenu du README et du journal d’usage de l’IA.
 - Ce que j’ai gardé ou modifié : J’ai intégré la documentation proposée.
 
+### Entrée 7
+- Date : 10/12/2026
+- Outil : ChatGPT
+- Besoin : Publier mon portfolio sur Internet.
+- Proposition de l’IA : Créer un dépôt GitHub, importer les fichiers et configurer GitHub Pages.
+- Ce que j’ai gardé ou modifié : J’ai suivi les étapes proposées, ajouté les liens dans le README et corrigé le lien du courriel.
+- Vérification : J’ai ouvert le site publié, testé les fonctionnalités et vérifié la console du navigateur. Aucune erreur JavaScript visible. Seule l’icône favicon.ico est manquante.
+
+
 ## Bilan
 
 - Idées : aide importante de l’IA pour organiser le projet.

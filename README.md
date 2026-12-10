@@ -27,3 +27,9 @@ Ce projet est un portfolio personnel réalisé dans le cadre du cours Introducti
 
 ## Utilisation
 Ouvrir le fichier index.html dans un navigateur web.
+
+
+## Liens du projet
+
+- Dépôt GitHub : https://github.com/Azouaou-boukari/portfolio
+- Site web : https://azouaou-boukari.github.io/portfolio/

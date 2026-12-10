@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+    <body>
+
+<header>
+    <h1>Azouaou Boukari</h1>
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="accueil">
+        <h2>Bienvenue sur mon portfolio</h2>
+        <p>Je suis étudiant en programmation informatique.</p>
+        <a href="#projets">Découvrir mes projets</a>
+    </section>
+
+<section id="a-propos">
+    <h2>À propos de moi</h2>
+    <p>Je suis étudiant en programmation informatique au Collège La Cité.</p>
+    <p>Je suis motivé et passionné par l'informatique. Mon objectif est de devenir développeur logiciel.</p>
+</section>
+
+<section id="competences">
+    <h2>Mes compétences</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>C#</li>
+        <li>SQL</li>
+    </ul>
+</section>
+
+
+<section id="projets">
+    <h2>Mes projets</h2>
+    <div id="liste-projets"></div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Courriel : <a href="mailto:exemple@email.com">2754216@collegelacite.ca</a></p>
+
+    <form id="formulaire-contact">
+        <p>
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" />
+        </p>
+        <p>
+            <label for="courriel">Courriel</label>
+            <input type="email" id="courriel" name="courriel" />
+        </p>
+        <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+        </p>
+        <button type="submit">Envoyer</button>
+    </form>
+    <p id="confirmation"></p>
+</section>
+
+
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Azouaou Boukari</p>
+</footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
